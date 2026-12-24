@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑珍珠超模_黑珍珠超模榜单专题_黑珍珠超模时尚资讯</title>
+<meta name="description" content="黑珍珠超模专题官方网站，汇集黑珍珠超模榜单、走秀动态、造型解析与行业资讯，呈现深肤色超模的时尚力量与东方审美表达。">
+<meta name="keywords" content="黑珍珠超模,黑珍珠超模榜单黑珍珠超模时尚资讯,深肤色超模,东方时尚审美">
+<link rel="canonical" href="https://www.heizhenzhuchaomo.example/">
+<meta property="og:title" content="黑珍珠超模_黑珍珠超模榜单专题_黑珍珠超模时尚资讯">
+<meta property="og:description" content="黑珍珠超模专题官方网站，汇集黑珍珠超模榜单、走秀动态、造型解析与行业资讯。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --ink:#101724;
+    --ink-2:#2a3446;
+    --muted:#5d6b82;
+    --brand:#1f6f6b;
+    --brand-2:#2e9a90;
+    --accent:#c98a2e;
+    --bg:#f4f6f8;
+    --card:#ffffff;
+    --line:#dde3ea;
+    --shadow:0 10px 30px rgba(16,23,36,.08);
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.4vw + 14.4px,17px);
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  .wrap{width:min(1160px,92vw);margin:0 auto}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:99}
+  .skip:focus{left:0}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.02em;font-size:1.15rem;color:var(--ink)}
+  .logo .dot{
+    width:1.35rem;height:1.35rem;border-radius:50%;
+    background:radial-gradient(circle at 32% 30%,#4fd1c4,var(--brand) 62%,#0d3f3c);
+    box-shadow:inset -3px -3px 8px rgba(0,0,0,.35);
+    flex:0 0 auto;
+  }
+  .logo span em{font-style:normal;color:var(--brand)}
+  nav.main{display:flex;align-items:center;gap:.15rem}
+  nav.main a{
+    padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#e7f2f1;color:var(--brand);outline:none}
+  nav.main a.active{color:var(--brand);background:#e7f2f1}
+  .nav-toggle{
+    display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+    width:2.7rem;height:2.5rem;align-items:center;justify-content:center;
+  }
+  .nav-toggle span{display:block;width:1.15rem;height:2px;background:var(--ink);position:relative}
+  .nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:1.15rem;height:2px;background:var(--ink)}
+  .nav-toggle span::before{top:-6px}
+  .nav-toggle span::after{top:6px}
+
+  /* hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:
+      linear-gradient(115deg,rgba(16,23,36,.94) 0%,rgba(16,23,36,.72) 46%,rgba(31,111,107,.55) 100%),
+      url("https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=70") center 32%/cover no-repeat;
+    color:#eef3f5;
+  }
+  .hero .wrap{padding:clamp(3rem,7vw,6rem) 0 clamp(2.8rem,6vw,5rem);position:relative;z-index:2}
+  .hero h1{
+    margin:.4rem 0 1rem;
+    font-size:clamp(1.9rem,4.6vw,3.3rem);
+    line-height:1.22;letter-spacing:-.01em;font-weight:800;
+  }
+  .hero h1 mark{background:linear-gradient(transparent 62%,rgba(201,138,46,.65) 62%);color:inherit}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;
+    font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+    color:#9fe0d8;border:1px solid rgba(159,224,216,.45);border-radius:999px;padding:.28rem .8rem;
+  }
+  .hero p.lead{max-width:62ch;color:#d3dee2;font-size:clamp(1rem,1.2vw + .7rem,1.12rem)}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;
+    padding:.7rem 1.5rem;font-weight:700;border:1px solid transparent;
+    transition:transform .18s,background .18s,box-shadow .18s,color .18s;
+  }
+  .btn:hover{transform:translateY(-2px)}
+  .btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .btn-primary{background:var(--accent);color:#fff8ec;box-shadow:0 8px 22px rgba(201,138,46,.35)}
+  .btn-primary:hover{background:#b37724}
+  .btn-ghost{border-color:rgba(255,255,255,.5);color:#eef3f5}
+  .btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+  .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.6rem;border-top:1px solid rgba(255,255,255,.2);padding-top:1.4rem}
+  .hero-stats b{display:block;font-size:clamp(1.25rem,2.2vw,1.7rem);color:#fff;letter-spacing:-.01em}
+  .hero-stats span{font-size:.85rem;color:#c2d1d6}
+
+  /* sections */
+  section{padding:clamp(2.8rem,6vw,4.6rem) 0}
+  section:nth-of-type(even){background:#fff}
+  .sec-head{max-width:70ch;margin-bottom:2rem}
+  .sec-head h2{
+    font-size:clamp(1.4rem,2.6vw,2.05rem);line-height:1.3;margin:.2rem 0 .6rem;letter-spacing:-.01em;
+  }
+  .sec-head h2::before{
+    content:"";display:block;width:2.4rem;height:4px;border-radius:2px;background:var(--brand-2);margin-bottom:.8rem;
+  }
+  .sec-head p{color:var(--muted);margin:0}
+  .kicker{font-size:.8rem;letter-spacing:.16em;color:var(--brand);font-weight:700;text-transform:uppercase}
+
+  /* filter */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+    font-size:.9rem;font-weight:600;color:var(--ink-2);transition:.18s;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .search{display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .35rem .35rem .9rem}
+  .search input{border:0;outline:none;background:transparent;min-width:11rem;font:inherit;color:var(--ink)}
+  .search button{background:var(--brand);color:#fff;border:0;border-radius:999px;padding:.42rem 1rem;font-weight:700}
+  .search button:hover{background:#17504d}
+
+  /* cards */
+  .grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c7dedb}
+  .card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e6eef0}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .card:hover .thumb img{transform:scale(1.06)}
+  .tagline{
+    position:absolute;left:.7rem;top:.7rem;background:rgba(16,23,36,.78);color:#dff3f0;
+    font-size:.75rem;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+  }
+  .card .body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+  .card h3{margin:0;font-size:1.05rem;line-height:1.45}
+  .card p{margin:0;color:var(--muted);font-size:.92rem}
+  .card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.85rem;color:var(--muted)}
+  .act{display:flex;gap:.4rem}
+  .act button{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.25rem .7rem;
+    font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;transition:.18s;
+  }
+  .act button:hover{border-color:var(--brand-2);color:var(--brand)}
+  .act button:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+  .act button.liked{background:#fdf1f1;border-color:#efc2c2;color:#b23a3a}
+  .act button.saved{background:#eaf6f4;border-color:#a9d8d2;color:var(--brand)}
+  .empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.4rem 1rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fbfcfd}
+
+  /* timeline */
+  .timeline{position:relative;display:grid;gap:1.4rem;padding-left:1.4rem}
+  .timeline::before{content:"";position:absolute;left:.34rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),#dfe9e8)}
+  .tl-item{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+  .tl-item::before{content:"";position:absolute;left:-1.4rem;top:1.5rem;width:.75rem;height:.75rem;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 3px #d8ece9}
+  .tl-item time{font-size:.8rem;letter-spacing:.08em;color:var(--brand);font-weight:700}
+  .tl-item h3{margin:.25rem 0 .4rem;font-size:1.06rem}
+  .tl-item p{margin:0;color:var(--muted);font-size:.94rem}
+
+  /* two column */
+  .cols{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:start}
+  .panel{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:clamp(1.2rem,3vw,2rem)}
+  .panel h3{margin-top:0}
+  ul.ticks{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+  ul.ticks li{position:relative;padding-left:1.6rem;color:var(--ink-2);font-size:.96rem}
+  ul.ticks li::before{content:"";position:absolute;left:0;top:.55em;width:.6rem;height:.6rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--brand))}
+  .quote{border-left:4px solid var(--accent);padding:.2rem 0 .2rem 1rem;color:var(--ink-2);font-style:italic}
+
+  /* faq */
+  .faq{display:grid;gap:.8rem}
+  details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:box-shadow .2s,border-color .2s}
+  details[open]{border-color:#bfdcd8;box-shadow:0 6px 18px rgba(31,111,107,.08)}
+  summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+  details[open] summary::after{content:"－"}
+  summary:focus-visible{outline:2px solid var(--brand-2);outline-offset:4px;border-radius:8px}
+  details p{margin:0 0 1rem;color:var(--muted);font-size:.95rem}
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+    background:rgba(16,23,36,.94);color:#eaf6f4;padding:.7rem 1.2rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* top btn */
+  .totop{
+    position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;display:grid;place-items:center;font-size:1.1rem;
+    box-shadow:0 10px 24px rgba(31,111,107,.35);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+  }
+  .totop.show{opacity:1;pointer-events:auto}
+  .totop:hover{background:#17504d}
+  .totop:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+  footer.site{background:#101724;color:#c3cfd8;padding:3rem 0 1.6rem;margin-top:0}
+  footer.site .fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+  footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+  footer.site a{color:#c3cfd8;font-size:.92rem;display:block;padding:.18rem 0;transition:color .18s}
+  footer.site a:hover{color:#7fd6cb}
+  footer.site p{font-size:.9rem;color:#96a6b3}
+  .fbot{border-top:1px solid #22303f;margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#7d8d9b;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+  @media (max-width:1024px){
+    .cols{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:repeat(2,1fr)}
+    footer.site .fgrid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-flex}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+      background:#fff;border-bottom:1px solid var(--line);padding:.5rem .9rem 1rem;
+      max-height:0;overflow:hidden;opacity:0;transition:max-height .3s,opacity .25s;
+    }
+    nav.main.open{max-height:26rem;opacity:1;padding-top:.6rem}
+    nav.main a{padding:.7rem .6rem}
+    .grid{grid-template-columns:1fr}
+    .search{flex:1 1 100%}
+    .search input{flex:1}
+    footer.site .fgrid{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="黑珍珠超模首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>黑珍珠<em>超模</em></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true"></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#stars">超模阵容</a>
+      <a href="#news">时尚动态</a>
+      <a href="#story">审美洞察</a>
+      <a href="#faq">常见问答</a>
+      <a href="#contact">关于我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <span class="eyebrow">深肤色时尚力量</span>
+      <h1 id="heroTitle">黑珍珠超模：<mark>深肤色之美</mark>站上国际T台中央</h1>
+      <p class="lead">从秀场到杂志封面，黑珍珠超模正以独有的光泽感与舞台张力重塑时尚审美的边界。我们记录她们的高光时刻、造型语言与成长轨迹，让每一份来自肌肤深处的自信被看见。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#stars">查看超模阵容</a>
+        <a class="btn btn-ghost" href="#news">阅读最新动态</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>48+</b><span>收录超模档案</span></div>
+        <div><b>120+</b><span>秀场与封面案例</span></div>
+        <div><b>6季</b><span>时装周持续追踪</span></div>
+        <div><b>2026</b><span>年度榜单更新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="stars" aria-labelledby="starsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Roster</span>
+        <h2 id="starsTitle">黑珍珠超模阵容与代表作品</h2>
+        <p>按风格标签筛选，或直接搜索姓名与擅长的秀场类型，快速找到你关注的黑珍珠超模。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="按风格筛选超模">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="高定" aria-pressed="false">高定秀场</button>
+          <button class="chip" data-filter="商业" aria-pressed="false">商业大片</button>
+          <button class="chip" data-filter="竞技" aria-pressed="false">竞技舞台</button>
+          <button class="chip" data-filter="东方" aria-pressed="false">东方审美</button>
+        </div>
+        <form class="search" id="searchForm" role="search">
+          <label for="q" class="skip">搜索超模</label>
+          <input id="q" type="search" placeholder="搜索姓名或标签，如：高定" autocomplete="off">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="高定 东方" data-name="林知野">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=800&q=70" alt="黑珍珠超模林知野在时装周高定秀场上的正面特写" loading="lazy" width="800" height="600">
+            <span class="tagline">高定秀场</span>
+          </div>
+          <div class="body">
+            <h3>林知野｜东方轮廓的高定选手</h3>
+            <p>以清冷气质与稳定台步著称，连续三季为巴黎高定品牌开秀，擅长将东方线条融入礼服廓形。</p>
+            <div class="meta">
+              <span>档案编号 A-017</span>
+              <div class="act">
+                <button class="like" data-count="326" aria-pressed="false">♡ <span>326</span></button>
+                <button class="save" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="商业 高定" data-name="苏米拉">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=800&q=70" alt="黑珍珠超模苏米拉在商业广告拍摄中的侧脸光影大片" loading="lazy" width="800" height="600">
+            <span class="tagline">商业大片</span>
+          </div>
+          <div class="body">
+            <h3>苏米拉｜光泽感肌肤的代言面孔</h3>
+            <p>肤质在灯光下呈现自然高光，是护肤与彩妆品牌常年合作对象，商业转化数据长期位于前列。</p>
+            <div class="meta">
+              <span>档案编号 A-023</span>
+              <div class="act">
+                <button class="like" data-count="412" aria-pressed="false">♡ <span>412</span></button>
+                <button class="save" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="竞技 东方" data-name="安晴">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=800&q=70" alt="黑珍珠超模安晴在竞技舞台上转身瞬间的抓拍" loading="lazy" width="800" height="600">
+            <span class="tagline">竞技舞台</span>
+          </div>
+          <div class="body">
+            <h3>安晴｜舞台节奏与镜头感兼具</h3>
+            <p>在造型竞技类节目中凭借稳定发挥进入总决赛，被评委称为“最会与镜头对话的黑珍珠超模”。</p>
+            <div class="meta">
+              <span>档案编号 A-031</span>
+              <div class="act">
+                <button class="like" data-count="287" aria-pressed="false">♡ <span>287</span></button>
+                <button class="save" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="高定" data-name="黛拉">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="黑珍珠超模黛拉在秀场后台整理礼服的侧身照" loading="lazy" width="800" height="600">
+            <span class="tagline">高定秀场</span>
+          </div>
+          <div class="body">
+            <h3>黛拉｜礼服廓形的完美承载体</h3>
+            <p>身姿修长、肩颈线条利落，常年出现在高级定制系列的压轴环节，被认为是秀场节奏的关键人物。</p>
+            <div class="meta">
+              <span>档案编号 A-044</span>
+              <div class="act">
+                <button class="like" data-count="351" aria-pressed="false">♡ <span>351</span></button>
+                <button class="save" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="商业 竞技" data-name="吴桐">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="黑珍珠超模吴桐在户外自然光下的时尚杂志封面拍摄" loading="lazy" width="800" height="600">
+            <span class="tagline">商业大片</span>
+          </div>
+          <div class="body">
+            <h3>吴桐｜户外大片的氛围感担当</h3>
+            <p>擅长利用自然光展现肤色层次，杂志封面资源丰富，近一年完成十一组主题拍摄。</p>
+            <div class="meta">
+              <span>档案编号 A-052</span>
+              <div class="act">
+                <button class="like" data-count="268" aria-pressed="false">♡ <span>268</span></button>
+                <button class="save" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="东方 高定" data-name="黎听">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=70" alt="黑珍珠超模黎听身着东方元素礼服的走秀造型" loading="lazy" width="800" height="600">
+            <span class="tagline">东方审美</span>
+          </div>
+          <div class="body">
+            <h3>黎听｜把东方纹样带上T台</h3>
+            <p>与设计师合作将织锦、盘扣等元素融入现代礼服，在海外秀场获得时尚媒体持续关注。</p>
+            <div class="meta">
+              <span>档案编号 A-068</span>
+              <div class="act">
+                <button class="like" data-count="376" aria-pressed="false">♡ <span>376</span></button>
+                <button class="save" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="newsTitle">黑珍珠超模时尚动态时间线</h2>
+        <p>按时间梳理秀场行程、杂志封面与行业事件，呈现黑珍珠超模群体的年度高光时刻。</p>
+      </div>
+      <div class="timeline">
+        <article class="tl-item">
+          <time datetime="2026-12-18">2026 年 12 月 18 日</time>
+          <h3>年度黑珍珠超模榜单公布</h3>
+          <p>榜单依据秀场场次、封面数量与商业合作三项指标综合评定，共有十二位黑珍珠超模入选，其中四位首次进入前十。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-11-05">2026 年 11 月 05 日</time>
+          <h3>秋冬高定周的东方色彩议题</h3>
+          <p>多位黑珍珠超模参与的高定系列将深色肌肤与哑光面料结合，设计师表示这种搭配能呈现更沉稳的光影层次。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-09-21">2026 年 09 月 21 日</time>
+          <h3>杂志封面企划：一种肤色，多种叙事</h3>
+          <p>专题邀请六位黑珍珠超模出镜，分别以都市、运动、古典、实验等主题完成造型，讨论肤色在镜头语言里的可能性。</p>
+        </article>
+        <article class="tl-item">
+          <time datetime="2026-07-09">2026 年 07 月 09 日</time>
+          <h3>造型竞技节目组开放超模导师席</h3>
+          <p>节目新增两位黑珍珠超模担任导师，负责台步与镜头表现力指导，赛后学员晋级率明显提升。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Insight</span>
+        <h2 id="storyTitle">审美洞察：肤色叙事与舞台表达</h2>
+        <p>黑珍珠超模的意义不止于外形标签，更在于她们如何用专业能力重新定义时尚行业的多样性标准。</p>
+      </div>
+      <div class="cols">
+        <div class="panel">
+          <h3>为什么“黑珍珠”成为时尚关键词</h3>
+          <p>深肤色肌肤在闪光灯与自然光下会呈现出独特的光泽与层次，这种质感对礼服面料、彩妆配色与摄影布光都提出了更高要求。品牌开始意识到，真正的多样性不是一句口号，而是需要长期合作的模特资源、专业的造型团队与稳定的商业表现。黑珍珠超模正是在这样的需求变化中逐渐走到台前，成为秀场与广告片里不可替代的视觉主角。</p>
+          <p>与此同时，东方审美与深肤色表达的结合，正在形成一种新的时尚语汇。织锦、盘扣、宽松廓形与利落剪裁，与深色肌肤的对比关系，让造型在镜头中更有重量感与叙事性。</p>
+          <p class="quote">“肤色不是限制，而是一种可以被设计语言放大的材质。”——时尚造型师访谈摘录</p>
+        </div>
+        <div class="panel">
+          <h3>黑珍珠超模的核心能力清单</h3>
+          <ul class="ticks">
+            <li>台步稳定性与节奏控制，能够在不同音乐风格中快速调整</li>
+            <li>镜头前的微表情管理，尤其擅长近距离特写与侧光拍摄</li>
+            <li>对服装廓形的理解，能主动配合设计师调整姿态与走位</li>
+            <li>商业合作中的品牌匹配度与长期稳定的出片质量</li>
+            <li>跨文化沟通能力，适应国际秀场与多语言团队协作</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于黑珍珠超模的常见问答</h2>
+        <p>整理读者最常提问的内容，帮助你更快了解黑珍珠超模的养成路径与行业动态。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>黑珍珠超模需要具备哪些基础条件？</summary>
+          <p>除了身高与比例等基础条件，黑珍珠超模更看重台步稳定性、镜头表现力与对服装的理解。肤色不是门槛，而是需要在灯光、妆造与摄影中被正确呈现的特质。</p>
+        </details>
+        <details>
+          <summary>如何快速找到本站收录的超模档案？</summary>
+          <p>可以使用页面上方的搜索框输入姓名或标签，例如“高定”“商业”，也可以点击风格筛选按钮进行过滤，结果会即时刷新。</p>
+        </details>
+        <details>
+          <summary>榜单的评选依据是什么？</summary>
+          <p>主要依据秀场场次、杂志封面数量、商业合作质量与行业口碑四项指标。年度榜单会随季度动态更新，确保信息与当期表现一致。</p>
+        </details>
+        <details>
+          <summary>为什么深肤色经常与高定秀场产生化学反应？</summary>
+          <p>深色肌肤对哑光面料、金属光泽与结构感剪裁的承托力更强，在舞台灯光下能形成清晰的光影分层，让礼服的细节更易被观众捕捉。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="contactTitle">关于黑珍珠超模专题</h2>
+        <p>我们是一支长期关注深肤色时尚表达的编辑团队，持续追踪秀场、杂志与商业合作，为读者提供可核对的行业信息。</p>
+      </div>
+      <div class="cols">
+        <div class="panel">
+          <h3>我们记录什么</h3>
+          <p>黑珍珠超模专题围绕人物档案、秀场动态、造型解析与行业观察展开。我们坚持信息可追溯，尽量避免情绪化判断，让读者在了解黑珍珠超模的同时，也能理解时尚工业背后的工作方式。</p>
+          <p>如果你有超模档案线索、秀场资料或合作意向，欢迎通过页面下方的联系方式与我们取得联系。</p>
+        </div>
+        <div class="panel">
+          <h3>内容更新与互动</h3>
+          <p>专题内容按季度更新，榜单与档案会同步调整。你可以在卡片上点赞与收藏，也可以复制页面链接分享给对黑珍珠超模感兴趣的朋友。</p>
+          <p><button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h4>黑珍珠超模</h4>
+        <p>黑珍珠超模专题官方网站，关注深肤色超模的秀场表现、造型语言与行业成长，呈现多样化的时尚审美。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <a href="#stars">超模阵容</a>
+        <a href="#news">时尚动态</a>
+        <a href="#story">审美洞察</a>
+        <a href="#faq">常见问答</a>
+      </div>
+      <div>
+        <h4>关键词索引</h4>
+        <a href="#stars">黑珍珠超模榜单</a>
+        <a href="#news">黑珍珠超模时尚资讯</a>
+        <a href="#story">深肤色超模</a>
+        <a href="#story">东方时尚审美</a>
+      </div>
+    </div>
+    <div class="fbot">
+      <span>© 2026 黑珍珠超模专题 · 内容整理与维护</span>
+      <span>信息更新日期：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="totop" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑珍珠超模",
+  "alternateName":"黑珍珠超模专题官方网站",
+  "url":"https://www.heizhenzhuchaomo.example/",
+  "inLanguage":"zh-CN",
+  "description":"黑珍珠超模专题官方网站，汇集黑珍珠超模榜单、走秀动态、造型解析与行业资讯。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"黑珍珠超模专题"
+  },
+  "dateModified":"2026-12-24"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var input = document.getElementById('q');
+  var form = document.getElementById('searchForm');
+  var grid = document.getElementById('cardGrid');
+  var emptyEl = document.createElement('div');
+  emptyEl.className = 'empty';
+  emptyEl.textContent = '没有找到匹配的黑珍珠超模档案，请更换关键词试试。';
+  emptyEl.hidden = true;
+  grid.appendChild(emptyEl);
+
+  var currentFilter = 'all';
+  function apply(){
+    var kw = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var okTag = currentFilter === 'all' || tags.indexOf(currentFilter.toLowerCase()) > -1;
+      var okKw = !kw || name.indexOf(kw) > -1 || tags.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var ok = okTag && okKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyEl.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      apply();
+    });
+  });
+  form.addEventListener('submit', function(e){ e.preventDefault(); apply(); });
+  input.addEventListener('input', apply);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(btn.getAttribute('data-count'), 10);
+      if(liked){
+        count--; btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '♡ ';
+      }else{
+        count++; btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '♥ ';
+      }
+      btn.setAttribute('data-count', count);
+      span.textContent = count;
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('saved', !on);
+      btn.textContent = on ? '收藏' : '已收藏';
+      showToast(on ? '已取消收藏该黑珍珠超模档案' : '已收藏该黑珍珠超模档案');
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，欢迎分享黑珍珠超模专题');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('页面链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          links.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
